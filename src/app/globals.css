@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 99%;
+    --foreground: 222 47% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+    --primary: 222 47% 11%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 200 100% 72%;
+    --accent-foreground: 222 47% 11%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214 20% 90%;
+    --input: 214 20% 90%;
+    --ring: 200 100% 72%;
+    --radius: 1.25rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background font-sans text-primary antialiased;
+    background-image:
+      radial-gradient(circle at top, rgba(110, 193, 255, 0.28), transparent 32%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(244, 248, 251, 0.82));
+  }
+
+  ::selection {
+    background: rgba(110, 193, 255, 0.35);
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply border border-white/60 bg-white/60 backdrop-blur-xl shadow-glass;
+  }
+
+  .section-shell {
+    @apply relative overflow-hidden rounded-[2rem] border border-white/60 bg-white/70 shadow-soft backdrop-blur-md;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+

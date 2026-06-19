@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#FAFBFC"/>
+  <circle cx="202" cy="86" r="260" fill="#6EC1FF" fill-opacity="0.18"/>
+  <circle cx="1040" cy="594" r="280" fill="#6EC1FF" fill-opacity="0.16"/>
+  <rect x="60" y="52" width="1080" height="526" rx="40" fill="white" stroke="#E5E7EB"/>
+  <text x="116" y="160" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="6">VELRON STORE</text>
+  <text x="116" y="250" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="800">Argentina Home Jersey 2026</text>
+  <text x="116" y="318" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">Premium fabric. HD printing. COD. All India delivery.</text>
+  <rect x="116" y="390" width="176" height="56" rx="28" fill="#111827"/>
+  <text x="154" y="425" fill="white" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700">WhatsApp Order</text>
+  <text x="116" y="500" fill="#111827" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="800">Rs 2,499</text>
+  <text x="245" y="500" fill="#64748B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500" text-decoration="line-through">Rs 4,999</text>
+  <g>
+    <rect x="740" y="90" width="300" height="420" rx="34" fill="#F4F8FB"/>
+    <path d="M810 120H970L995 176L950 212V468H830V212L785 176L810 120Z" fill="white" stroke="#D3E4F1" stroke-width="8"/>
+    <path d="M845 132H880V468H845V132Z" fill="#6EC1FF"/>
+    <path d="M910 132H945V468H910V132Z" fill="#6EC1FF"/>
+    <path d="M880 132H910V468H880V132Z" fill="#111827"/>
+    <circle cx="895" cy="190" r="32" fill="#F8D84E"/>
+    <path d="M895 166L902 182H920L906 193L912 211L895 200L878 211L884 193L870 182H888L895 166Z" fill="#111827"/>
+  </g>
+</svg>
